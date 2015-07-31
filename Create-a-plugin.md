@@ -1,0 +1,4 @@
+Creating a plugin for the web-starter generator is pretty straightforward. First you need to create a regular Yeoman generator. This can be done by hand or via the generator generator. Next you'll need to add a sub-generator called "web-starter." This will function the same as any other Yeoman sub-generator. The expectation is that it will use the [Yeoman run loop](http://yeoman.io/authoring/running-context.html), so you'll generally add a `prompting` object with appropriate function as well as a `writing` object.
+
+## Parent
+When executed the sub-generator will receive a reference to the parent web-starter generator in `this.options`. It's expected that answers from the `prompting` phase will be merged into an `answers` object on that, for instance `_.extend(answers, this.options.parent.answers)` being called in the callback from `this.prompt`. This allows plugins to potentially couple themselves together and use information captured from another plugin.
