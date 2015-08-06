@@ -1,1 +1,1 @@
-* [Creating a web-starter generator plugin](create-plugin)
+* [Creating a web-starter generator plugin](Create-a-plugin)
