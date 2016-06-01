@@ -2,6 +2,10 @@ To begin with you'll need to make sure the web starter generator is installed gl
 
     sudo npm install -g generator-web-starter
 
+Or, to get the latest development version,
+
+    sudo npm install -g forumone/generator-web-starter
+
 After installing the generator you'll need to update your project by re-running the generator from inside the project directory with the following:
 
     yo web-starter:app
