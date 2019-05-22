@@ -1,3 +1,7 @@
+# Unreleased
+
+* Capistrano variables (such as `:wordpress_wpcfm`) are now set correctly.
+
 # 2.0.1
 
 * For projects that don't use `web` as the installation root, the auto-generated `web/` directory is removed. This affects Drupal 8-based projects that use `drupal-composer/drupal-project`.
