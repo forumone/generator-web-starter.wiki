@@ -1,4 +1,4 @@
-# Unreleased
+# 2.0.2
 
 * Capistrano variables (such as `:wordpress_wpcfm`) are now set correctly.
 * Linked files and directories are now correct - they point to the site root at `services/wordpress` or `services/drupal` instead of the project root.
