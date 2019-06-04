@@ -1,10 +1,14 @@
-# 2.0.2
+# 2.0.3
 
 * Capistrano variables (such as `:wordpress_wpcfm`) are now set correctly.
 * Linked files and directories are now correct - they point to the site root at `services/wordpress` or `services/drupal` instead of the project root.
 * Better `.env` support:
   * A `.env` file is generated for Drupal 8 projects
   * The Capistrano `:linked_files` variable is supported for keeping credentials on the server instead of in code.
+
+# 2.0.2
+
+This version was erroneously published with old code and is identical to 2.0.1.
 
 # 2.0.1
 
