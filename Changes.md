@@ -1,4 +1,4 @@
-# Unreleased
+# 2.1.0
 
 * Gesso 3.x is now scaffolded. The generators now no longer output containers that would be used by `forumone-cli`'s `theme` topic (the `theme:build` and `theme:watch` commands); instead, users are expected to use `f1 run` to access the Gesso container directly. A migration guide for projects wanting to use the new structure for Gesso 2.x is forthcoming.
 
