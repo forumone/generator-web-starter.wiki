@@ -1,3 +1,7 @@
+# 2.1.1
+
+* As a result of introducing Debian PHP images for Gesso, Drush image builds broke due to relying on Alpine's `apk` command. Drush images are now correctly scaffolded with Alpine cli tags.
+
 # 2.1.0
 
 * Gesso 3.x is now scaffolded. The generators now no longer output containers that would be used by `forumone-cli`'s `theme` topic (the `theme:build` and `theme:watch` commands); instead, users are expected to use `f1 run` to access the Gesso container directly. Projects using Gesso 2.x can follow the [migration guide](Gesso-2.x-Container-Migration) to avoid using the now-deprecated commands.
