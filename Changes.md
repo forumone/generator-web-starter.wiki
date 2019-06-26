@@ -1,5 +1,6 @@
 # Unreleased
 
+* When Gesso is added to a Drupal 8 project, the dependencies `drupal/components`, `drupal/twig_field_value`, and `drupal/twig_tweak` are automatically added via `composer require`. (Note that they must still be manually enabled after a site installation.)
 * When activating the Capistrano plugin, the post-scaffolding reminder no longer lies about how to create new stages.
 
 # 2.1.1
