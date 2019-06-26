@@ -1,3 +1,7 @@
+# Unreleased
+
+* When activating the Capistrano plugin, the post-scaffolding reminder no longer lies about how to create new stages.
+
 # 2.1.1
 
 * As a result of introducing Debian PHP images for Gesso, Drush image builds broke due to relying on Alpine's `apk` command. Drush images are now correctly scaffolded with Alpine cli tags.
