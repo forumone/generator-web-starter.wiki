@@ -1,4 +1,4 @@
-# Unreleased
+# 2.1.3
 
 * The Webpack SPA generator no longer invokes `npm install` twice.
 * `webpack.config.js` has been updated to reflect new configuration styles in the following plugins and loaders:
