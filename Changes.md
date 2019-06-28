@@ -1,3 +1,10 @@
+# Unreleased
+
+* The Webpack SPA generator no longer invokes `npm install` twice.
+* `webpack.config.js` has been updated to reflect new configuration styles in the following plugins and loaders:
+  * `CleanWebpackPlugin`
+  * `css-loader`
+
 # 2.1.2
 
 * When Gesso is added to a Drupal 8 project, the dependencies `drupal/components`, `drupal/twig_field_value`, and `drupal/twig_tweak` are automatically added via `composer require`. (Note that they must still be manually enabled after a site installation.)
