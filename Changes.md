@@ -1,3 +1,7 @@
+# Unreleased
+
+* Webpack SPAs now use the Terser minifier instead of UglifyJS.
+
 # 2.1.3
 
 * The Webpack SPA generator no longer invokes `npm install` twice.
