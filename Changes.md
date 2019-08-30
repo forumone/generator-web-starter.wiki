@@ -1,6 +1,7 @@
 # Unreleased
 
 * Webpack SPAs now use the Terser minifier instead of UglifyJS.
+* A bug with the Capistrano linked directories for Drupal 8 has been addressed.
 
 # 2.1.3
 
