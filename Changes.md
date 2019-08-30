@@ -2,6 +2,7 @@
 
 * Webpack SPAs now use the Terser minifier instead of UglifyJS.
 * A bug with the Capistrano linked directories for Drupal 8 has been addressed.
+* For WordPress projects not using `wecodemore/wpstarter`, a `wp-cli.yml` file is generated to prevent the `wp` command from failing to find the site code.
 
 # 2.1.3
 
