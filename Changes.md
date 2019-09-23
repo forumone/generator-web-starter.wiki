@@ -1,5 +1,9 @@
 # Unreleased
 
+* ESLint conversion: both the generator and new Webpack SPAs are linted with ESLint.
+
+# 2.2.0
+
 * Webpack SPAs now use the Terser minifier instead of UglifyJS.
 * A bug with the Capistrano linked directories for Drupal 8 has been addressed.
 * For WordPress projects not using `wecodemore/wpstarter`, a `wp-cli.yml` file is generated to prevent the `wp` command from failing to find the site code.
