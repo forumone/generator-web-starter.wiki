@@ -1,6 +1,7 @@
 # Unreleased
 
 * ESLint conversion: both the generator and new Webpack SPAs are linted with ESLint.
+* The memory limit has been removed in the Drush container.
 
 # 2.2.0
 
