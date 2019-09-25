@@ -2,6 +2,7 @@
 
 * ESLint conversion: both the generator and new Webpack SPAs are linted with ESLint.
 * The memory limit has been removed in the Drush container.
+* `composer.json` files now document the runtime platform, obviating the need for `--ignore-platform-reqs` when using `f1 composer`.
 
 # 2.2.0
 
