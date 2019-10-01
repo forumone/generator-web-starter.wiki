@@ -2,7 +2,7 @@
 
 * ESLint conversion: both the generator and new Webpack SPAs are linted with ESLint.
 * The memory limit has been removed in the Drush and WP-CLI containers.
-* `composer.json` files now document the runtime platform, obviating the need for `--ignore-platform-reqs` when using `f1 composer`.
+* `composer.json` files now document the runtime platform, obviating the need for `--ignore-platform-reqs` when using `f1 composer`. Existing projects can follow the update directions in [Adding Platform Config to composer.json](Adding-Platform-Config-to-composer.json).
 * The nginx FastCGI header size has been increased for Drupal 8 sites.
 * The WP-CFM plugin is enabled before performing configuration pulls in Capistrano.
 * A custom WP-CLI container is now built in order to include SSH.
