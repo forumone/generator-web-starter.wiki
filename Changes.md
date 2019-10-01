@@ -5,6 +5,7 @@
 * `composer.json` files now document the runtime platform, obviating the need for `--ignore-platform-reqs` when using `f1 composer`.
 * The nginx FastCGI header size has been increased for Drupal 8 sites.
 * The WP-CFM plugin is enabled before performing configuration pulls in Capistrano.
+* A custom WP-CLI container is now built in order to include SSH.
 
 # 2.2.0
 
