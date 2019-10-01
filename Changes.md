@@ -1,4 +1,4 @@
-# Unreleased
+# 2.3.0
 
 * ESLint conversion: both the generator and new Webpack SPAs are linted with ESLint.
 * The memory limit has been removed in the Drush and WP-CLI containers.
