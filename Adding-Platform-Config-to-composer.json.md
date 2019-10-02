@@ -43,5 +43,5 @@ WordPress only requires the MySQLi extension:
 
 # Further Reading
 
-* Drupal: [`505de3ad5e`](https://github.com/forumone/generator-web-starter/commit/3429a3b159b0be0f3b396dd057d2e3c2fb6621d1)
+* Drupal: [`505de3ad5e`](https://github.com/forumone/generator-web-starter/commit/505de3ad5ecb184a9d264607df114cfcdd24f789)
 * WordPress: [`3429a3b159`](https://github.com/forumone/generator-web-starter/commit/3429a3b159b0be0f3b396dd057d2e3c2fb6621d1)
